@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+dist
+artifacts
+cache
+typechain-types
+coverage
+*.config.js
+*.config.mjs
+
